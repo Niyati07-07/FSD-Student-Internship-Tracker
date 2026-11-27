@@ -3,7 +3,7 @@
 A responsive **Student Internship Tracker** web application built with **Vite + React (JavaScript)** and **React Router**, featuring role-based authentication (`student` and `admin`), full CRUD via modal forms, Table and Kanban board views, deadline alerts, and Render Static Site deployment readiness.
 
 ## Live Demo
-[ADD RENDER URL AFTER DEPLOYMENT]
+[https://fsd-student-internship-tracker.onrender.com](https://fsd-student-internship-tracker.onrender.com)
 
 ## Login Credentials
 | Role    | Username (Email)   | Password    |
